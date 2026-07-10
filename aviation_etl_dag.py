@@ -21,7 +21,7 @@ PROJECT_DIR = os.environ.get("APDV_PROJECT_DIR", "/opt/apdv")
 PY = f"cd {PROJECT_DIR} && python"
 
 default_args = {
-    "owner": "aditya",
+    "owner": "Saurav",
     "retries": 2,
     "retry_delay": timedelta(minutes=5),
 }
