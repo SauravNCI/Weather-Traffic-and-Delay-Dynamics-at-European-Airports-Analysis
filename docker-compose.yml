@@ -1,0 +1,24 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: apdv_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  postgres:
+    image: postgres:16
+    container_name: apdv_postgres
+    environment:
+      POSTGRES_DB: aviation_dw
+      POSTGRES_USER: apdv
+      POSTGRES_PASSWORD: apdv_password
+    ports:
+      - "5433:5432"   # host port 5433 avoids clashing with a local PostgreSQL
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+volumes:
+  mongo_data:
+  pg_data:
