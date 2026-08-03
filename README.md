@@ -301,12 +301,3 @@ In descending order of value:
 ## Data licensing and attribution
 
 EUROCONTROL data is published as open data via the [Aviation Intelligence Portal](https://ansperformance.eu/data/); check the portal's current terms before redistribution. METAR observations are retrieved from the [NOAA Aviation Weather Center](https://aviationweather.gov/data/api/) public data API. Both are used here for non-commercial academic research.
-
-## Author
-
-**Aditya Tomar** — MSc in Data Analytics, National College of Ireland, Dublin
-Module H9APDV — Advanced Programming for Data Visualisation
-
-## Licence
-
-MIT — see `LICENSE`. This licence covers the pipeline code; it does not extend to the third-party datasets, which remain under their own terms.
